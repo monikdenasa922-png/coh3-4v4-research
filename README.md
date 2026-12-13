@@ -19,8 +19,8 @@
 
 ### 报告在哪里
 
-研究写成了两份报告：**匹配报告**和**平衡报告**。公开版放在 `reports/` 目录（目前是占位，报告尚未放入）。
-报告所依据的汇总表在 `results/`。
+研究写成了两份报告：**匹配报告**和**平衡报告**。公开版在 [`reports/`](reports/) 目录，中英文各一份（PDF）。
+报告所依据的汇总表在 `results/`；平衡报告里的出兵时间和比例来自 cohdb.com 的录像数据，仓库里没有对应的表。
 
 ### 目录
 
@@ -30,7 +30,7 @@
 | `simulation/` | 排队时间模拟器 `simulate.py` 和虚构的样例数据 |
 | `analysis/` | 处理 coh3stats 开放数据的脚本：下载、整理、各项分析 |
 | `results/` | 汇总结果表：按版本、分段、同队人数、参数档位分开的胜率、合格率和区间 |
-| `reports/` | 两份报告的公开版（待放入） |
+| `reports/` | 两份报告的公开版（中英文 PDF） |
 | `tools/` | 对比结果、合并模拟表、发布前检查用的小工具 |
 | `DATA_SOURCES.md` | 数据来源、日期范围、怎么获取 |
 | `ENVIRONMENT.md` | Python 版本和依赖 |
@@ -148,8 +148,9 @@ data. The repository contains:
 ### Where the reports are
 
 The research is written up in two reports, a **matchmaking report** and a **balance report**. Their public
-versions go in `reports/` (currently a placeholder; the reports have not been added yet). The tables they are
-based on are in `results/`.
+versions are in [`reports/`](reports/), each in Chinese and English (PDF). The tables they are based on are in
+`results/`; the build timings and shares in the balance report come from cohdb.com replay data, and the
+repository has no table for them.
 
 ### Layout
 
@@ -159,7 +160,7 @@ based on are in `results/`.
 | `simulation/` | The queue simulator `simulate.py` and a fictional sample data set |
 | `analysis/` | Scripts for the coh3stats open data: download, preparation, analyses |
 | `results/` | Aggregate tables: win rates, qualified-match rates and intervals by patch, rating band, team composition and parameter preset |
-| `reports/` | Public versions of the two reports (to be added) |
+| `reports/` | Public versions of the two reports (PDF, Chinese and English) |
 | `tools/` | Helpers to compare results, merge simulation tables and check the repository before publishing |
 | `DATA_SOURCES.md` | Data sources, date ranges, how to obtain the data |
 | `ENVIRONMENT.md` | Python version and packages |

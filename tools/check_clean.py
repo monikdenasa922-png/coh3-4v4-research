@@ -4,6 +4,7 @@
 Looks for: absolute local paths, e-mail addresses, Steam ids, key / token / cookie patterns, identifier-like
 columns in result tables, and any extra words given on the command line (for example a machine user name or
 player names; they are passed at run time so that they are not stored in the repository).
+PDF files are only searched in their uncompressed bytes (document properties); their page text is not read.
 
 Usage (from the repository root):
   python tools/check_clean.py
@@ -71,6 +72,24 @@ def main():
     files = tracked_files()
     for rel in files:
         text = text_of(rel)
+        if text is None and rel.lower().endswith(".pdf"):
+            # Page text in a PDF is compressed and is NOT read here; only the uncompressed bytes (document
+            # properties and the like) are searched, as Latin-1 and as UTF-16. Read the report itself before publishing.
+            raw = open(os.path.join(REPO, rel), "rb").read()
+            views = [raw.decode("latin-1"), raw.decode("utf-16-be", "ignore"), raw.decode("utf-16-le", "ignore")]
+            for view in views:
+                for label, rx in (PATTERNS[0], PATTERNS[2]):
+                    m = re.search(r"[\\/]Users[\\/]\w+", view) if label == "absolute path" else rx.search(view)
+                    if m:
+                        print(f"{label:20s} {rel}: {m.group(0)[:60]}")
+                        hits += 1
+                low = view.lower()
+                for w in lowered:
+                    if w in low:
+                        print(f"{'forbidden word':20s} {rel}: {w}")
+                        hits += 1
+            print(f"PDF (properties only) {rel}")
+            continue
         if text is None:
             print(f"BINARY (not scanned)  {rel}")
             hits += 1
