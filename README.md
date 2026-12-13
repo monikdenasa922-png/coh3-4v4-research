@@ -20,7 +20,7 @@
 ### 报告在哪里
 
 研究写成了两份报告：**匹配报告**和**平衡报告**。公开版在 [`reports/`](reports/) 目录，中英文各一份（PDF）。
-报告所依据的汇总表在 `results/`；平衡报告里的出兵时间和比例来自 cohdb.com 的录像数据，仓库里没有对应的表。
+报告所依据的汇总表在 `results/`；平衡报告里的出兵时间和比例来自 cohdb.com 的录像数据，仓库里没有对应的表；按对局时长和按地图分开的胜率也没有对应的表。
 
 ### 目录
 
@@ -150,7 +150,7 @@ data. The repository contains:
 The research is written up in two reports, a **matchmaking report** and a **balance report**. Their public
 versions are in [`reports/`](reports/), each in Chinese and English (PDF). The tables they are based on are in
 `results/`; the build timings and shares in the balance report come from cohdb.com replay data, and the
-repository has no table for them.
+repository has no table for them, nor for its win rates split by game length and by map.
 
 ### Layout
 
