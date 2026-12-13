@@ -1,0 +1,7 @@
+# 数据来源：cohdb.com
+# 说明：早期抽样（来自 cohdb.com 的一小批 4v4 对局）上的逻辑回归系数：因变量是盟军是否获胜，自变量是第 1–4 名的对位分差（盟军减轴心，每 100 分）。只有汇总值，没有单局或玩家记录。全量重算见 results/matchmaking_status/task3_gap_and_result.csv（table = logit_allies_win，band = ALL）。 / Data source: cohdb.com. Logistic-regression coefficients from an early small sample of 4v4 matches: Allies win ~ position gaps at ranks 1-4 (Allies minus Axis, per 100 points). Aggregate values only.
+term,coef_cohdb_sample
+pos1,0.24
+pos2,0.20
+pos3,0.14
+pos4,0.24

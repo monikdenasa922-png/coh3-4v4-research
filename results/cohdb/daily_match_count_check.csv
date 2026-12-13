@@ -1,0 +1,4 @@
+# 数据来源：cohdb.com
+# 说明：2026-11-17（UTC）这一天 4v4 自动匹配的对局数，cohdb.com 上显示的数字，用来核对 coh3stats 开放数据的覆盖（开放数据同一天是 5248 局，见 results/matchmaking_status/daily_counts.csv）。只有一个汇总值。 / Data source: cohdb.com. Number of 4v4 automatch matches shown on cohdb.com for 2026-11-17 (UTC), used to check the coverage of the coh3stats open data (5248 that day). One aggregate value.
+date_utc,n_4v4_automatch_matches_cohdb
+2026-11-17,5259

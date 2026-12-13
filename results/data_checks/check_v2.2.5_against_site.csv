@@ -1,0 +1,6 @@
+﻿n_wehrmacht,n_matches_here,n_matches_site,n_matches_diff_pct,axis_win_rate_pct,ci_lo_pct,ci_hi_pct,axis_win_rate_site_pct,win_rate_diff_pts,agrees
+0,6136,6143,-0.11,52.74,51.49,53.99,52.7,0.04,yes
+1,34993,35152,-0.45,52.63,52.1,53.15,52.5,0.13,yes
+2,78054,78407,-0.45,51.49,51.14,51.84,51.4,0.09,yes
+3,69714,69989,-0.39,48.92,48.55,49.29,48.9,0.02,yes
+4,23859,24037,-0.74,45.68,45.05,46.31,45.5,0.18,yes

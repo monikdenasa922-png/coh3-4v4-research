@@ -1,0 +1,25 @@
+﻿# Data source: coh3stats.com open data
+# Cross-faction ratings, 11-05 to 2026-11-17. For each player and each faction the post-match rating of the last match is taken; for players who played two or more factions, the distribution of the gap between their highest and their lowest faction rating, split by the rating band of the highest rating. variant=factions_with_20plus_games only counts factions with at least 20 matches played (ratings move a lot during the first 20 matches).
+table,variant,band_of_highest_faction,n_players,gap_median,gap_p75,gap_p90,gap_mean,gap_ge200_k,gap_ge200_rate,gap_ge200_lo,gap_ge200_hi,flag,n_factions,share_k,share_rate,share_lo,share_hi
+cross_faction_gap,all_factions,ALL,17801,143.0,223.0,308.0,161.0,5611,0.3152,0.3084,0.3221,,,,,,
+cross_faction_gap,all_factions,<1000,7777,118.0,194.0,274.0,137.1,1836,0.2361,0.2268,0.2456,,,,,,
+cross_faction_gap,all_factions,1000-1199,5415,146.0,217.0,289.0,157.9,1661,0.3067,0.2946,0.3192,,,,,,
+cross_faction_gap,all_factions,1200-1399,2667,174.0,251.0,328.0,184.1,1075,0.4031,0.3846,0.4218,,,,,,
+cross_faction_gap,all_factions,1400-1599,1264,200.0,292.0,390.7,214.2,633,0.5008,0.4733,0.5283,,,,,,
+cross_faction_gap,all_factions,1600-1799,444,214.0,325.2,455.7,247.1,250,0.5631,0.5166,0.6085,,,,,,
+cross_faction_gap,all_factions,1800+,234,272.0,413.8,573.8,316.1,156,0.6667,0.604,0.7239,,,,,,
+factions_played,all_factions,,33741,,,,,,,,,,1,15940,0.4724,0.4671,0.4778
+factions_played,all_factions,,33741,,,,,,,,,,2,8831,0.2617,0.2571,0.2664
+factions_played,all_factions,,33741,,,,,,,,,,3,4713,0.1397,0.136,0.1434
+factions_played,all_factions,,33741,,,,,,,,,,4,4257,0.1262,0.1227,0.1298
+cross_faction_gap,factions_with_20plus_games,ALL,12891,139.0,215.0,297.0,155.9,3813,0.2958,0.288,0.3037,,,,,,
+cross_faction_gap,factions_with_20plus_games,<1000,4462,112.0,183.0,258.0,130.2,936,0.2098,0.1981,0.222,,,,,,
+cross_faction_gap,factions_with_20plus_games,1000-1199,4074,133.0,199.0,269.0,143.0,1018,0.2499,0.2368,0.2634,,,,,,
+cross_faction_gap,factions_with_20plus_games,1200-1399,2460,162.0,238.0,310.0,172.1,882,0.3585,0.3398,0.3777,,,,,,
+cross_faction_gap,factions_with_20plus_games,1400-1599,1225,194.0,280.0,366.6,204.2,585,0.4776,0.4497,0.5055,,,,,,
+cross_faction_gap,factions_with_20plus_games,1600-1799,439,208.0,314.5,423.8,233.5,240,0.5467,0.4999,0.5927,,,,,,
+cross_faction_gap,factions_with_20plus_games,1800+,231,270.0,402.5,527.0,300.8,152,0.658,0.5947,0.7162,,,,,,
+factions_played,factions_with_20plus_games,,25817,,,,,,,,,,1,12926,0.5007,0.4946,0.5068
+factions_played,factions_with_20plus_games,,25817,,,,,,,,,,2,6653,0.2577,0.2524,0.2631
+factions_played,factions_with_20plus_games,,25817,,,,,,,,,,3,3300,0.1278,0.1238,0.132
+factions_played,factions_with_20plus_games,,25817,,,,,,,,,,4,2938,0.1138,0.11,0.1177

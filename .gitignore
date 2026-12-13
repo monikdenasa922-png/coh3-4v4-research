@@ -1,0 +1,20 @@
+# working data and outputs: never committed (data/ holds player ids from the open data)
+/data/
+/output/
+*.pkl
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.numba_cache/
+*.nbi
+*.nbc
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

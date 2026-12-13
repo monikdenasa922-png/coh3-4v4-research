@@ -1,0 +1,23 @@
+﻿# Data source: coh3stats.com open data
+# Parties: the shares of party vs solo / party vs party / solo vs solo matches (by whether each team contains a party) and the shares expected if matchmaking "ignored parties" (when a share p of the teams contains a party: 2p(1-p), p^2, (1-p)^2); in party vs solo matches, how much higher the average rating of the party side is, its win rate and its Elo-predicted win rate; the win rate of the party side when the average rating gap between the two teams is within 25 (1600 and above listed separately). Both party definitions (loose and strict).
+version,party_rule,table,n_matches,team_has_party_rate,party_vs_solo_k,party_vs_solo_n,party_vs_solo_rate,party_vs_solo_lo,party_vs_solo_hi,party_vs_solo_expected_if_ignored,party_vs_party_k,party_vs_party_n,party_vs_party_rate,party_vs_party_lo,party_vs_party_hi,party_vs_party_expected_if_ignored,solo_vs_solo_k,solo_vs_solo_n,solo_vs_solo_rate,solo_vs_solo_lo,solo_vs_solo_hi,solo_vs_solo_expected_if_ignored,party_minus_solo_avg_mean,party_minus_solo_avg_median,party_pred_win_elo_mean,party_wins_k,party_wins_n,party_wins_rate,party_wins_lo,party_wins_hi,flag
+v3.0,loose_3h_2games,mix,75913,0.6298,33051,75913,0.4354,0.4319,0.4389,0.4663,31286,75913,0.4121,0.4086,0.4156,0.3967,11576,75913,0.1525,0.15,0.1551,0.137,,,,,,,,,
+v3.0,loose_3h_2games,party_vs_solo_all,33051,,,,,,,,,,,,,,,,,,,,3.4663,1.0,0.5044,16859,33051,0.5101,0.5047,0.5155,
+v3.0,loose_3h_2games,party_vs_solo_avg_gap_le25,16631,,,,,,,,,,,,,,,,,,,,0.1513,0.25,0.5002,8342,16631,0.5016,0.494,0.5092,
+v3.0,loose_3h_2games,party_vs_solo_avg_gap_le25_avg8_1600plus,144,,,,,,,,,,,,,,,,,,,,-1.0677,-1.5,0.4985,73,144,0.5069,0.4262,0.5874,
+v3.0,loose_3h_2games,party_vs_solo_avg8_1600plus,503,,,,,,,,,,,,,,,,,,,,37.8136,14.75,0.5439,274,503,0.5447,0.501,0.5877,
+v3.0,strict_3_in_a_row,mix,75913,0.4166,34140,75913,0.4497,0.4462,0.4533,0.4861,14552,75913,0.1917,0.1889,0.1945,0.1735,27221,75913,0.3586,0.3552,0.362,0.3404,,,,,,,,,
+v3.0,strict_3_in_a_row,party_vs_solo_all,34140,,,,,,,,,,,,,,,,,,,,5.9115,2.0,0.5075,18073,34140,0.5294,0.5241,0.5347,
+v3.0,strict_3_in_a_row,party_vs_solo_avg_gap_le25,16673,,,,,,,,,,,,,,,,,,,,0.389,0.5,0.5006,8654,16673,0.519,0.5115,0.5266,
+v3.0,strict_3_in_a_row,party_vs_solo_avg_gap_le25_avg8_1600plus,238,,,,,,,,,,,,,,,,,,,,0.6576,1.875,0.5009,121,238,0.5084,0.4453,0.5713,
+v3.0,strict_3_in_a_row,party_vs_solo_avg8_1600plus,885,,,,,,,,,,,,,,,,,,,,45.5788,20.0,0.5526,498,885,0.5627,0.5298,0.5951,
+v2.2.5,loose_3h_2games,mix,213728,0.6548,90334,213728,0.4227,0.4206,0.4248,0.4521,94774,213728,0.4434,0.4413,0.4455,0.4287,28620,213728,0.1339,0.1325,0.1354,0.1192,,,,,,,,,
+v2.2.5,loose_3h_2games,party_vs_solo_all,90334,,,,,,,,,,,,,,,,,,,,3.8237,2.25,0.5048,45744,90334,0.5064,0.5031,0.5096,
+v2.2.5,loose_3h_2games,party_vs_solo_avg_gap_le25,33034,,,,,,,,,,,,,,,,,,,,0.1991,0.25,0.5003,16431,33034,0.4974,0.492,0.5028,
+v2.2.5,loose_3h_2games,party_vs_solo_avg_gap_le25_avg8_1600plus,207,,,,,,,,,,,,,,,,,,,,1.4034,1.75,0.502,100,207,0.4831,0.4159,0.5509,
+v2.2.5,loose_3h_2games,party_vs_solo_avg8_1600plus,1370,,,,,,,,,,,,,,,,,,,,55.7739,36.5,0.5625,772,1370,0.5635,0.5371,0.5896,
+v2.2.5,strict_3_in_a_row,mix,213728,0.3971,96604,213728,0.452,0.4499,0.4541,0.4788,36571,213728,0.1711,0.1695,0.1727,0.1577,80553,213728,0.3769,0.3748,0.379,0.3635,,,,,,,,,
+v2.2.5,strict_3_in_a_row,party_vs_solo_all,96604,,,,,,,,,,,,,,,,,,,,6.889,3.75,0.5084,50528,96604,0.523,0.5199,0.5262,
+v2.2.5,strict_3_in_a_row,party_vs_solo_avg_gap_le25,34351,,,,,,,,,,,,,,,,,,,,0.3132,0.5,0.5005,17520,34351,0.51,0.5047,0.5153,
+v2.2.5,strict_3_in_a_row,party_vs_solo_avg_gap_le25_avg8_1600plus,367,,,,,,,,,,,,,,,,,,,,1.2963,1.75,0.5019,171,367,0.4659,0.4155,0.5171,
+v2.2.5,strict_3_in_a_row,party_vs_solo_avg8_1600plus,2798,,,,,,,,,,,,,,,,,,,,61.1203,49.0,0.569,1652,2798,0.5904,0.5721,0.6085,

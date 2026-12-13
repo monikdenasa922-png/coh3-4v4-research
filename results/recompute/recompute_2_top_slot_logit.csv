@@ -1,0 +1,25 @@
+﻿# Data source: coh3stats.com open data
+# Logistic regression (Newton's method in numpy); the dependent variable is whether Allies won; d = position gaps by rank, Allies - Axis (per 100 points). The shape term = d1 - (d2+d3+d4)/3 is a linear combination of the four gaps and cannot go into the same model as the four gaps, so there is a separate model B: average rating gap + shape term.
+version,model,term,coef,se,n
+v3.0,A: win ~ d1+d2+d3+d4 (per 100),intercept,-0.1317,0.0078,75913
+v3.0,A: win ~ d1+d2+d3+d4 (per 100),d1,0.2374,0.007,75913
+v3.0,A: win ~ d1+d2+d3+d4 (per 100),d2,0.2265,0.0103,75913
+v3.0,A: win ~ d1+d2+d3+d4 (per 100),d3,0.2312,0.0104,75913
+v3.0,A: win ~ d1+d2+d3+d4 (per 100),d4,0.1929,0.007,75913
+v3.0,B: win ~ mean(d) + shape (per 100),intercept,-0.1302,0.0077,75913
+v3.0,B: win ~ mean(d) + shape (per 100),mean_d,0.8898,0.0138,75913
+v3.0,B: win ~ mean(d) + shape (per 100),shape_d1_minus_mean_d2_d4,0.0274,0.0044,75913
+v3.0,B on team_total_gap_le100,intercept,-0.1175,0.0106,37227
+v3.0,B on team_total_gap_le100,mean_d,1.0472,0.0824,37227
+v3.0,B on team_total_gap_le100,shape_d1_minus_mean_d2_d4,0.0236,0.0064,37227
+v2.2.5,A: win ~ d1+d2+d3+d4 (per 100),intercept,-0.0173,0.0046,213728
+v2.2.5,A: win ~ d1+d2+d3+d4 (per 100),d1,0.247,0.0047,213728
+v2.2.5,A: win ~ d1+d2+d3+d4 (per 100),d2,0.2293,0.0076,213728
+v2.2.5,A: win ~ d1+d2+d3+d4 (per 100),d3,0.2231,0.0076,213728
+v2.2.5,A: win ~ d1+d2+d3+d4 (per 100),d4,0.1993,0.0047,213728
+v2.2.5,B: win ~ mean(d) + shape (per 100),intercept,-0.0171,0.0046,213728
+v2.2.5,B: win ~ mean(d) + shape (per 100),mean_d,0.9006,0.0069,213728
+v2.2.5,B: win ~ mean(d) + shape (per 100),shape_d1_minus_mean_d2_d4,0.0325,0.0033,213728
+v2.2.5,B on team_total_gap_le100,intercept,-0.0177,0.0072,77320
+v2.2.5,B on team_total_gap_le100,mean_d,1.0853,0.0516,77320
+v2.2.5,B on team_total_gap_le100,shape_d1_minus_mean_d2_d4,0.0264,0.0056,77320

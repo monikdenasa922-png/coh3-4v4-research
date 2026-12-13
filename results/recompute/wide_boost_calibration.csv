@@ -1,0 +1,7 @@
+﻿# Data source: coh3stats.com open data
+# Calibration of the matchmaking boost for wide parties: actual win rate, Elo prediction, the net rating-gap regression coefficient b1, the part beyond the prediction a (log-odds), and how many points must be added to each member to bring the win rate of the wide side down to the target (one value solved over all party sizes together, plus a separate value for each party size and a value that leaves out the part beyond the prediction).
+version,party_rule,spread_limit,n_wide_party_sides,actual_win_rate,actual_win_lo,actual_win_hi,elo_pred_mean,regression_pred_mean_a0,wide_avg_minus_opp_avg_mean,b0_side_intercept,b1_per_100_avg_gap,b1_se,excess_a_logodds,excess_a_se,target_win,boost_per_member_all_sizes,boost_per_member_without_excess,n_size2,win_size2,boost_size2,n_size3,win_size3,boost_size3,n_size4,win_size4,boost_size4
+v3.0,strict_3_in_a_row,500,5100,0.571,0.5573,0.5845,0.52,0.532,16.2325,-0.1209,0.8915,0.0138,0.1761,0.0299,0.4,90.4,64.0,1795,0.5365,132.9,1417,0.561,91.9,1888,0.6112,68.6
+v3.0,loose_3h_2games,500,6291,0.56,0.5477,0.5722,0.5174,0.5278,14.1759,-0.1209,0.8915,0.0138,0.1454,0.0269,0.4,82.6,61.5,1881,0.5258,125.2,1802,0.5316,86.1,2608,0.6043,64.8
+v2.2.5,strict_3_in_a_row,500,12817,0.5762,0.5676,0.5847,0.5245,0.5333,20.884,-0.0151,0.9016,0.0069,0.2068,0.0195,0.4,90.2,59.7,4199,0.5444,136.1,3966,0.5744,90.9,4652,0.6064,68.2
+v2.2.5,loose_3h_2games,500,15828,0.5636,0.5558,0.5713,0.5217,0.5295,18.4557,-0.0151,0.9016,0.0069,0.1637,0.0175,0.4,80.1,57.1,4086,0.5259,126.4,4914,0.5623,84.5,6828,0.587,63.4
